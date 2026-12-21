@@ -669,8 +669,6 @@ Tanda `visited` penting agar node tidak dikunjungi dua kali, sebab pada graph ti
 
 ### 3. Membuat prosedur untuk menampilkan hasil penelusuran BFS: `PrintBFS (Graph G, adrNode N)`
 
-> Catatan: pada soal modul tertulis "penelusuran DFS", tetapi nama prosedurnya `PrintBFS`, jadi yang dikerjakan adalah penelusuran BFS.
-
 Tambahkan deklarasi ini pada **graph.h**:
 ```C++
 void PrintBFS(Graph G, adrNode N);
