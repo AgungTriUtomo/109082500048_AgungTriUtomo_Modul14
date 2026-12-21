@@ -588,7 +588,6 @@ int main() {
 ### Output Unguided 1 :
 
 ##### Output 1
-##### Output 1
 ![Screenshot Output Unguided 1_1](https://github.com/AgungTriUtomo/109082500048_AgungTriUtomo_Modul14/blob/main/Output%20Unguided/OutputUnguided1.png)
 
 
@@ -648,7 +647,6 @@ Tambahkan pemanggilan ini pada **main.cpp** (sebelum `return 0;`):
 ```
 ### Output Unguided 2 :
 
-##### Output 1
 ##### Output 1
 ![Screenshot Output Unguided 2_1](https://github.com/AgungTriUtomo/109082500048_AgungTriUtomo_Modul14/blob/main/Output%20Unguided/OutputUnguided2.png)
 
@@ -714,7 +712,6 @@ Tambahkan pemanggilan ini pada **main.cpp** (sebelum `return 0;`):
 ```
 ### Output Unguided 3 :
 
-##### Output 1
 ##### Output 1
 ![Screenshot Output Unguided 3_1](https://github.com/AgungTriUtomo/109082500048_AgungTriUtomo_Modul14/blob/main/Output%20Unguided/OutputUnguided3.png)
 
