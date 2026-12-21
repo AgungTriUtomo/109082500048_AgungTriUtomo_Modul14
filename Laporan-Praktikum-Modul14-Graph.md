@@ -1,5 +1,5 @@
 # <h1 align="center">Laporan Praktikum Modul 14 - Graph</h1>
-<p align="center"> AGung Tri Utomo - 109082500048</p>
+<p align="center"> Agung Tri Utomo - 109082500048</p>
 
 ## Dasar Teori
 
